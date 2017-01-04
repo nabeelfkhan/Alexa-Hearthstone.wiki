@@ -1,5 +1,7 @@
 Welcome to the Alexa-Hearthstone wiki!
 
+Video: https://www.youtube.com/watch?v=azVw8j2fcWM
+
 Here are the resources I used to create this
 
 	- Flask-ask
